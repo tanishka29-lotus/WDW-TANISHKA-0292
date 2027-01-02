@@ -1,0 +1,117 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f4f6f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container {
+  width: 900px;
+  max-width: 100%;
+  background-color: #dce9ee;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 2px solid #b8cdd6;
+}
+
+/* Header */
+.header {
+  background-color: #55547a;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+.header h1 {
+  font-size: 26px;
+}
+
+/* Courses Layout */
+.courses {
+  display: flex;
+  gap: 20px;
+  padding: 25px;
+}
+
+/* Single Card */
+.card {
+  flex: 1;
+  background-color: #e6f0f3;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid #c6dbe3;
+  padding-bottom: 20px;
+  overflow: hidden;
+}
+
+/* Top Icon Box */
+.icon {
+  height: 110px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 42px;
+  font-weight: bold;
+  color: #3a537a;
+}
+
+.web { background-color: #c2e0f4; }
+.data { background-color: #cbd7e6; }
+.java { background-color: #c8dec9; }
+
+/* Card Title Strip */
+.card h2 {
+  font-size: 18px;
+  padding: 10px;
+  color: #2c3e50;
+}
+
+.web-title { background-color: #9ec5df; }
+.data-title { background-color: #b4c3d6; }
+.java-title { background-color: #b0cfb1; }
+
+/* Details */
+.duration {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #34495e;
+}
+
+.price {
+  margin: 8px 0 12px;
+  font-size: 17px;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.desc {
+  font-size: 13px;
+  color: #5d6d7e;
+  padding: 0 15px;
+  margin-bottom: 18px;
+  line-height: 1.4;
+}
+
+/* Button */
+button {
+  background-color: #6c638c;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #554c73;
+}
